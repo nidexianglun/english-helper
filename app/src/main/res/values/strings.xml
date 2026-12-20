@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">英语助手</string>
+    <string name="a11y_desc">用于读取小程序题目文本并自动点击答案选项</string>
+</resources>
